@@ -1,7 +1,17 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
-<svg width="100%" height="100%" viewBox="0 0 100 115" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xml:space="preserve" xmlns:serif="http://www.serif.com/" style="fill-rule:evenodd;clip-rule:evenodd;stroke-linejoin:round;stroke-miterlimit:2;">
-    <g transform="matrix(1,0,0,1,-40.2987,-32.6047)">
-        <path id="Fill-4" d="M56.625,87.225L89.996,106.498L123.375,87.225L123.375,109.274L89.996,128.539L56.625,109.274L56.625,87.225ZM121.335,69.552L89.996,87.641L58.666,69.552L89.996,51.462L121.335,69.552ZM135.62,116.343L89.996,142.678L44.38,116.343L44.38,63.658L89.996,37.323L133.579,62.482L125.416,67.192L89.996,46.744L54.584,67.192L52.543,68.376L52.543,111.625L89.996,133.257L123.375,113.984L127.457,111.625L127.457,80.156L89.996,101.78L56.625,82.515L56.625,73.086L89.996,92.36L125.416,71.911L135.62,66.017L135.62,116.343ZM89.996,32.605L40.299,61.307L40.299,118.694L89.996,147.396L139.702,118.694L139.702,61.307L137.661,60.123L89.996,32.605Z" style="fill:rgb(254,254,254);"/>
+<svg width="100%" height="100%" viewBox="0 0 100 50" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xml:space="preserve" xmlns:affinity="https://www.affinity.studio/" style="fill-rule:evenodd;clip-rule:evenodd;stroke-linejoin:round;stroke-miterlimit:2;">
+    <g transform="matrix(1,0,0,1,-4454.808523,-1491.25)">
+        <g id="Working" transform="matrix(0.5,0,0,0.2475,4479.808523,1501.76875)">
+            <rect x="-50" y="-42.5" width="200" height="200" style="fill:none;"/>
+            <clipPath id="_clip1">
+                <rect x="-50" y="-42.5" width="200" height="200"/>
+            </clipPath>
+            <g clip-path="url(#_clip1)">
+                <g transform="matrix(-2.489593,0,0,5.029481,11264.617308,-7705.91115)">
+                    <path d="M4520.538,1534.537C4515.402,1539.673 4509.711,1544.236 4504.598,1549.395C4507.04,1546.067 4509.263,1542.586 4511.511,1539.122L4498.282,1523.679L4464.431,1563.4C4491.209,1558.972 4517.987,1558.712 4544.766,1563.483L4520.538,1534.537Z" style="fill:rgb(45,42,43);"/>
+                </g>
+            </g>
+        </g>
     </g>
 </svg>
