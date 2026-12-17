@@ -66,7 +66,7 @@ body.modal-open .nav{display:none}
   .nav{padding:30px 30px}
   .nav-links{display:none}
   .hamburger{display:block}
-  .logo-img{height:55px}
+  .logo-img{height:45px}
   .grid{padding:0 30px 15px}
   .menu-nav a{font-size:22pt;text-transform:uppercase;letter-spacing:.5px;margin:25px 0;font-weight:700}
   .menu-close{position:fixed;top:15px;right:30px;margin-top:0}
